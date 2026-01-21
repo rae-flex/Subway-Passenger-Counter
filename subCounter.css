@@ -1,0 +1,54 @@
+body {/* General styling style for the h2 elements in the html file linked to this css file.*/
+    background-image: url("bentley_photo.jpeg"); /*Use this to attach pics to a .css file.*/
+    background-size: cover;
+    font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+    text-align: center;
+    height: 100vh;
+}
+
+.container {/*This is the way you style a class in the HTML that has been named*/
+    background-color: white;
+    opacity: 0.7;
+    max-width: 80%;
+    margin: auto;
+    border: 3px solid black;
+    border-radius: 10px
+}
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: blue;
+    font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 5vw;
+}
+h2 {
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+button { /* General styling style for the button elements in the html file linked to this css file.*/
+    border: 1px solid black;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+#increment-btn { /*Styling style for the elements with the id = increment-btn in the html file linked to this css file.*/
+    background: darkred;
+}
+
+#save-btn { /*Styling style for the elements with the id = save-btn in the html file linked to this css file.*/
+    background: darkgreen;
+}
+
+#save-el {
+    font-weight: bold;
+}
+
